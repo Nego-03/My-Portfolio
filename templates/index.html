@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="text-center">
+        <h1 class="display-4 fw-bold">Welcome to NEXVERSE</h1>
+        <p class="lead">A digital galaxy of Art, Code, and Creativity by Grizzly</p>
+        <img src="{{ url_for('static', filename='images/banner.jpg') }}" class="img-fluid rounded shadow mt-4" alt="Welcome Banner">
+    </div>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row align-items-center">
+    <div class="col-md-6 mb-4">
+        <img src="{{ url_for('static', filename='images/grizzly-profile.jpg') }}" class="img-fluid rounded shadow" alt="Grizzly">
+    </div>
+    <div class="col-md-6">
+        <h2 class="fw-bold">Hey, I’m Grizzly 👋</h2>
+        <p>
+            Welcome to NEXVERSE — I’m a creative mind passionate about merging art, gaming, storytelling, and code.
+            Whether it's 3D modeling, designing game characters, or crafting immersive apps and stories, I bring imagination to life.
+        </p>
+        <p>
+            Tools I use: <strong>Blender</strong>, <strong>PyCharm</strong>, <strong>Android Studio</strong>, <strong>Jetpack Compose</strong>, <strong>eFootball Mobile</strong>, and more.
+        </p>
+        <p>
+            Here, you’ll see everything I create: from action-packed comics and 3D renders to game mechanics and original code.
+        </p>
+        <p class="text-info">
+            Motto: <em>"Create worlds. Don’t just live in one."</em>
+        </p>
+    </div>
+</div>
+{% endblock %}

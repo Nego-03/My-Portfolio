@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="fw-bold text-center mb-4">My Work</h2>
+
+<div class="d-flex justify-content-center mb-4 flex-wrap gap-2">
+    <button class="btn btn-outline-info filter-btn" data-category="all">All</button>
+    <button class="btn btn-outline-info filter-btn" data-category="art">Art</button>
+    <button class="btn btn-outline-info filter-btn" data-category="3d">3D</button>
+    <button class="btn btn-outline-info filter-btn" data-category="code">Code</button>
+    <button class="btn btn-outline-info filter-btn" data-category="story">Story</button>
+</div>
+
+<h2 class="fw-bold text-center mb-4">My Work</h2>
+
+<!-- Category: Art -->
+<h4 class="text-info mt-5">🎨 Digital Art</h4>
+<div class="row">
+    <div class="col-md-4 mb-4 filter-item" data-category="art">
+    <div class="card bg-black text-light shadow">
+        <img src="{{ url_for('static', filename='images/art1.jpg') }}" class="card-img-top" alt="Art 1">
+        <div class="card-body">
+            <h5 class="card-title">Cyber Sketch</h5>
+            <p class="card-text">Futuristic AI-powered design.</p>
+        </div>
+    </div>
+</div>
+
+    <!-- Add more art pieces here -->
+</div>
+
+<!-- Category: 3D Models -->
+<h4 class="text-info mt-5">🧊 3D Models</h4>
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card bg-black text-light shadow">
+            <img src="{{ url_for('static', filename='images/model1.jpg') }}" class="card-img-top" alt="3D Model 1">
+            <div class="card-body">
+                <h5 class="card-title">Robot Rig</h5>
+                <p class="card-text">A rigged low-poly sci-fi bot modeled in Blender.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Category: Code & Games -->
+<h4 class="text-info mt-5">💻 Code & Games</h4>
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card bg-black text-light shadow">
+            <img src="{{ url_for('static', filename='images/code1.jpg') }}" class="card-img-top" alt="Code Project 1">
+            <div class="card-body">
+                <h5 class="card-title">MedShwari App</h5>
+                <p class="card-text">An Android health app built with Jetpack Compose & Room DB.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Category: Stories / Writing -->
+<h4 class="text-info mt-5">📖 Stories & Comics</h4>
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card bg-black text-light shadow">
+            <img src="{{ url_for('static', filename='images/story1.jpg') }}" class="card-img-top" alt="Story 1">
+            <div class="card-body">
+                <h5 class="card-title">NeoHackers</h5>
+                <p class="card-text">A comic in progress — a hacker team vs a cyber-controlled city.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

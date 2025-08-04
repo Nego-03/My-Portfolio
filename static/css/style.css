@@ -1,0 +1,26 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+img {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+h2 {
+    color: #0dcaf0;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+.filter-btn.active {
+    background-color: #0dcaf0;
+    color: black;
+    font-weight: bold;
+}
